@@ -1,0 +1,3 @@
+﻿qa_id, department, ask, entities_json, relations_json, 人工修改备注
+Q0001,心血管科,高血压患者出现头晕怎么办?,"[{""text"": ""高血压"", ""type"": ""Disease"", ""normalized"": ""高血压""}]","[{""head"": ""高血压"", ""head_type"": ""Disease"", ""rel"": ""HAS_SYMPTOM"", ""tail"": ""头晕"", ""tail_type"": ""Symptom""}]",
+Q0002,神经科,癫痫发作怎么办?,"[{""text"": ""癫痫"", ""type"": ""Disease"", ""normalized"": ""癫痫""}]","[{""head"": ""癫痫"", ""head_type"": ""Disease"", ""rel"": ""HAS_SYMPTOM"", ""tail"": ""抽搐"", ""tail_type"": ""Symptom""}]",

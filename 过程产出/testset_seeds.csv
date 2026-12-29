@@ -1,0 +1,39 @@
+﻿question,golden_cypher,category
+癫痫有哪些症状?,"MATCH (d:Disease {name:'癫痫'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom, d.name AS disease",symptom
+胃炎的症状有哪些?,"MATCH (d:Disease {name:'胃炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom, d.name AS disease",symptom
+肝硬化有什么症状?,"MATCH (d:Disease {name:'肝硬化'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom, d.name AS disease",symptom
+高血压会出现哪些症状?,"MATCH (d:Disease {name:'高血压'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom, d.name AS disease",symptom
+脂肪肝的症状是什么?,"MATCH (d:Disease {name:'脂肪肝'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom, d.name AS disease",symptom
+慢性胃炎有哪些症状?,"MATCH (d:Disease {name:'慢性胃炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom, d.name AS disease",symptom
+消化不良有什么症状?,"MATCH (d:Disease {name:'消化不良'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom, d.name AS disease",symptom
+肝炎有哪些症状?,"MATCH (d:Disease {name:'肝炎'})-[:HAS_SYMPTOM]->(s:Symptom) RETURN s.name AS symptom, d.name AS disease",symptom
+高血压应该用什么药?,"MATCH (d:Disease {name:'高血压'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug, d.name AS disease",drug
+胃炎吃什么药?,"MATCH (d:Disease {name:'胃炎'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug, d.name AS disease",drug
+癫痫用什么药治疗?,"MATCH (d:Disease {name:'癫痫'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug, d.name AS disease",drug
+慢性胃炎可以用什么药?,"MATCH (d:Disease {name:'慢性胃炎'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug, d.name AS disease",drug
+脂肪肝吃什么药好?,"MATCH (d:Disease {name:'脂肪肝'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug, d.name AS disease",drug
+肝硬化用什么药物治疗?,"MATCH (d:Disease {name:'肝硬化'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug, d.name AS disease",drug
+乙肝大三阳怎么用药?,"MATCH (d:Disease {name:'乙肝大三阳'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug, d.name AS disease",drug
+胃溃疡吃什么药?,"MATCH (d:Disease {name:'胃溃疡'})-[:USES_DRUG]->(m:Drug) RETURN m.name AS drug, d.name AS disease",drug
+乙肝小三阳可以做哪些检查?,"MATCH (d:Disease {name:'乙肝小三阳'})-[:REQUIRES_EXAM]->(e:Exam) RETURN e.name AS exam, d.name AS disease",exam
+高血压需要做什么检查?,"MATCH (d:Disease {name:'高血压'})-[:REQUIRES_EXAM]->(e:Exam) RETURN e.name AS exam, d.name AS disease",exam
+癫痫可以做什么检查?,"MATCH (d:Disease {name:'癫痫'})-[:REQUIRES_EXAM]->(e:Exam) RETURN e.name AS exam, d.name AS disease",exam
+胃炎需要检查什么?,"MATCH (d:Disease {name:'胃炎'})-[:REQUIRES_EXAM]->(e:Exam) RETURN e.name AS exam, d.name AS disease",exam
+乙肝需要做哪些检查?,"MATCH (d:Disease {name:'乙肝'})-[:REQUIRES_EXAM]->(e:Exam) RETURN e.name AS exam, d.name AS disease",exam
+肝硬化要做哪些检查?,"MATCH (d:Disease {name:'肝硬化'})-[:REQUIRES_EXAM]->(e:Exam) RETURN e.name AS exam, d.name AS disease",exam
+胃病需要做什么检查?,"MATCH (d:Disease {name:'胃病'})-[:REQUIRES_EXAM]->(e:Exam) RETURN e.name AS exam, d.name AS disease",exam
+乙肝大三阳查什么?,"MATCH (d:Disease {name:'乙肝大三阳'})-[:REQUIRES_EXAM]->(e:Exam) RETURN e.name AS exam, d.name AS disease",exam
+癫痫属于哪个科室?,"MATCH (d:Disease {name:'癫痫'})-[:BELONGS_TO]->(p:Department) RETURN p.name AS department, d.name AS disease",department
+胃炎属于什么科室?,"MATCH (d:Disease {name:'胃炎'})-[:BELONGS_TO]->(p:Department) RETURN p.name AS department, d.name AS disease",department
+肝硬化看什么科?,"MATCH (d:Disease {name:'肝硬化'})-[:BELONGS_TO]->(p:Department) RETURN p.name AS department, d.name AS disease",department
+高血压属于哪个科室?,"MATCH (d:Disease {name:'高血压'})-[:BELONGS_TO]->(p:Department) RETURN p.name AS department, d.name AS disease",department
+脂肪肝挂什么科?,"MATCH (d:Disease {name:'脂肪肝'})-[:BELONGS_TO]->(p:Department) RETURN p.name AS department, d.name AS disease",department
+高血压有哪些并发症?,"MATCH (d:Disease {name:'高血压'})-[:COMPLICATES]->(d2:Disease) RETURN d2.name AS complication, d.name AS disease",complication
+肝硬化有什么并发症?,"MATCH (d:Disease {name:'肝硬化'})-[:COMPLICATES]->(d2:Disease) RETURN d2.name AS complication, d.name AS disease",complication
+脂肪肝的并发症有哪些?,"MATCH (d:Disease {name:'脂肪肝'})-[:COMPLICATES]->(d2:Disease) RETURN d2.name AS complication, d.name AS disease",complication
+乙肝病毒携带者有哪些并发症?,"MATCH (d:Disease {name:'乙肝病毒携带者'})-[:COMPLICATES]->(d2:Disease) RETURN d2.name AS complication, d.name AS disease",complication
+酒精性肝病有什么并发症?,"MATCH (d:Disease {name:'酒精性肝病'})-[:COMPLICATES]->(d2:Disease) RETURN d2.name AS complication, d.name AS disease",complication
+慢性浅表性胃炎的并发症?,"MATCH (d:Disease {name:'慢性浅表性胃炎'})-[:COMPLICATES]->(d2:Disease) RETURN d2.name AS complication, d.name AS disease",complication
+图中有多少种疾病?,MATCH (d:Disease) RETURN COUNT(d) AS count,count
+图中有多少个实体?,MATCH (d:Disease) RETURN COUNT(d) AS count,count
+图中有多少节点?,MATCH (d:Disease) RETURN COUNT(d) AS count,count
